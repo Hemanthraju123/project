@@ -1,0 +1,96 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+     background-color:rgba(241, 242, 244, 1.00) ;
+
+}
+
+nav{
+    position:fixed;
+    background-color: #2a55e5;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 45px;  
+    width: 100vw; 
+}
+
+.logo{
+    color: white ;
+    font-size: 30px;
+}
+
+.logo>span{
+    font-size: 30px;
+    color: rgb(255, 255, 0);
+}
+
+.login>a{
+    color: white;
+    background-color: #2a55e5;
+    padding: 6px;
+    font-size: 25px;
+    text-decoration: none;
+        
+}
+
+
+.links>a{
+    text-decoration: none;
+    color: white;
+}
+
+.links{
+    display: flex;
+    gap: 170px;  
+}
+.p1{
+    padding-top: 50px;
+    width: 98%;
+}
+
+.helpparent{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.helpcenter{
+    height: 550px;
+    width: 98%;
+    background-color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    background-color:  #172337;
+    color: whitesmoke;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 40px;
+    
+}
+
+.mail>h4{
+    color: #878787;
+}
+
+.Registered>h4{
+    color:#878787 ;
+}
